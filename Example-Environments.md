@@ -33,3 +33,17 @@ Unity ML Agents currently contains three example environments which demonstrate 
 
 
 ## Tennis
+
+* Set-up: Two-player game where agents control rackets to bounce ball over a net. 
+* Goal: The agents must bounce ball between one another while not dropping or sending ball out of bounds.
+* Agents: The environment contains two agent linked to a single brain.
+* Agent Reward Function (independent): 
+    * -0.1 To last agent to hit ball before going out of bounds or hitting ground/net (episode ends).
+    * +0.1 To agent when hitting ball after ball was hit by the other agent. 
+    * +0.1 To agent who didn't hit ball last when ball hits ground.
+* Brains: One brain with the following state/action space.
+    * State space: (Continuous) 6 variables corresponding to position of agent and nearest goal and obstacle.
+    * Action space: (Discrete) Size of 4, corresponding to movement toward net, away from net, jumping, and no-movement.
+    * Observations: None
+* Reset Parameters: One, corresponding to size of ball.
+
