@@ -6,7 +6,7 @@ Instructions here are adapted from this [Medium post](https://medium.com/towards
     * [Getting CUDA 8 to Work With openAI Gym on AWS and Compiling Tensorflow for CUDA 8 Compatibility](https://davidsanwald.github.io/2016/11/13/building-tensorflow-with-gpu-support.html)
     * [Installing TensorFlow on an AWS EC2 P2 GPU Instance](http://expressionflow.com/2016/10/09/installing-tensorflow-on-an-aws-ec2-p2-gpu-instance/)
     * [Updating Nvidia CUDA to 8.0.x in Ubuntu 16.04 – EC2 Gx instance](https://aichamp.wordpress.com/2016/11/09/updating-nvidia-cuda-to-8-0-x-in-ubuntu-16-04-ec2-gx-instance/)
-2. Move `python-api` to remote instance.
+2. Move `python` to remote instance.
 2. Install the required packages with `pip install requirements.txt`.
 3. Run the following commands to install Xorg:
     ```
@@ -26,7 +26,7 @@ Instructions here are adapted from this [Medium post](https://medium.com/towards
 
 If all steps worked correctly, upload an example binary built for Linux to the instance, and test it from python with:
 ```python
-from unityenv import UnityEnvironment
+from unityagents import UnityEnvironment
 
 env = UnityEnvironment(your_env)
 ```
