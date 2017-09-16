@@ -17,7 +17,7 @@ Download link available [here](https://store.unity.com/download?ref=update).
 If you are new to using the Unity Editor, you can find the general documentation [here](https://docs.unity3d.com/Manual/index.html).
 
 ### Clone the repository
-Once installed, you will want to clone the Agents GitHub repository. References will be made throughout to `unity-environment` and `python-api` directories. Both are located at the root of the repository. 
+Once installed, you will want to clone the Agents GitHub repository. References will be made throughout to `unity-environment` and `python` directories. Both are located at the root of the repository. 
 
 ## Building Unity Environment
 Launch the Unity Editor, and log in, if necessary. 
@@ -35,7 +35,7 @@ Launch the Unity Editor, and log in, if necessary.
 5. Choose your target platform:
     - (optional) Select “Developer Build” to log debug messages.
 6. Click *Build*:
-    - Save environment binary to the `python-api` sub-directory of the cloned repository *(you may need to click on the down arrow on the file chooser to be able to select that folder)*
+    - Save environment binary to the `python` sub-directory of the cloned repository *(you may need to click on the down arrow on the file chooser to be able to select that folder)*
 
 ## Installing Python API
 In order to train an agent within the framework, you will need to install Python 2 or 3, and the dependencies described below.
@@ -50,13 +50,13 @@ In order to train an agent within the framework, you will need to install Python
 * Tensorflow (1.0+)
 
 ### Installing Dependencies
-To install dependencies, run:
+To install dependencies, go into the `python` directory and run:
 
-`pip install -r python-api/requirements.txt`
+`pip install .`
 
 or 
 
-`pip3 install -r python-api/requirements.txt`
+`pip3 install  .`
 
 If your Python environment doesn't include `pip`, see these [instructions](https://packaging.python.org/guides/installing-using-linux-tools/#installing-pip-setuptools-wheel-with-linux-package-managers) on installing it.
 
@@ -70,7 +70,7 @@ To launch jupyter, run in the command line:
 
 Then navigate to `localhost:8888` to access the notebooks.
 
-To ensure that your environment and the Python API work as expected, you can use the `python-api/Basics` Jupyter notebook. This notebook contains a simple walkthrough of the functionality of the API. Within `Basics`, be sure to set `env_name` to the name of the environment file you built earlier.
+To ensure that your environment and the Python API work as expected, you can use the `python/Basics` Jupyter notebook. This notebook contains a simple walkthrough of the functionality of the API. Within `Basics`, be sure to set `env_name` to the name of the environment file you built earlier.
 
 ## Training the Brain with Reinforcement Learning
 
@@ -79,7 +79,7 @@ In order to train an agent to correctly balance the ball, we will use a Reinforc
 
 In order to train the agents within the Ball Balance environment:
 
-1. Open `python-api/PPO` notebook from Jupyter.
+1. Open `python/PPO` notebook from Jupyter.
 2. Set `env_name` to whatever you named your environment file.
 3. (opt) Set `run_path` directory to your choice. 
 4. Run all cells of notebook except for final.
@@ -116,7 +116,7 @@ Once the training process displays an average reward of ~20 or greater, you can 
 
 ### Embedding the trained model itself
 1. Run the final cell of the notebook under "Export the trained Tensorflow graph" to produce a `merged_graph.bytes` file. 
-2. Move `merged_graph.bytes` from `python-api/models/...` into `unity-environment/ML-Agents/Resources/TensorflowModels/`.
+2. Move `merged_graph.bytes` from `python/models/...` into `unity-environment/ML-Agents/Resources/TensorflowModels/`.
 3. Open the Unity Editor, and select the `3DBall` scene as described above. 
 4. Select the `3DBallBrain` object from the Scene hierarchy. 
 5. Change the `Type of Brain` to `Internal`.
