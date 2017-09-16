@@ -2,11 +2,11 @@ _Notice: Currently communication between Unity and Python takes place over an op
 
 # Loading a Unity Environment
 
-Python-side communication happens through `UnityEnvironment` which is located in `python-api/unityenv.py`. To load a Unity environment from a built binary file, put the file in the same directory as unityenv.py. In python, run:
+Python-side communication happens through `UnityEnvironment` which is located in `python/unityagents`. To load a Unity environment from a built binary file, put the file in the same directory as `unityagents`. In python, run:
 
 
 ```python
-from unityenv import UnityEnvironment
+from unityagents import UnityEnvironment
 env = UnityEnvironment(file_name=filename, worker_num=0)
 ```
 
