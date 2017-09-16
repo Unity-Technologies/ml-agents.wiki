@@ -20,6 +20,8 @@ Unity ML Agents currently contains three example environments which demonstrate 
 
 ## GridWorld
 
+![GridWorld](../raw/master/images/gridworld.png)
+
 * Set-up: A version of the classic grid-world task. Scene contains agent, goal, and obstacles. 
 * Goal: The agent must navigate the grid to the goal while avoiding the obstacles.
 * Agents: The environment contains one agent linked to a single brain.
@@ -35,6 +37,8 @@ Unity ML Agents currently contains three example environments which demonstrate 
 
 
 ## Tennis
+
+![Tennis](../raw/master/images/tennis.png)
 
 * Set-up: Two-player game where agents control rackets to bounce ball over a net. 
 * Goal: The agents must bounce ball between one another while not dropping or sending ball out of bounds.
