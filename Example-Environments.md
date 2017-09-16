@@ -4,6 +4,8 @@ Unity ML Agents currently contains three example environments which demonstrate 
 
 ## 3DBall
 
+![Balance Ball](../raw/master/images/balance.png)
+
 * Set-up: A balance-ball task, where the agent controls the platform. 
 * Goal: The agent must balance the platform in order to keep the ball on it for as long as possible.
 * Agents: The environment contains 12 agents of the same kind, all linked to a single brain.
