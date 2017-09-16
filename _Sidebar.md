@@ -1,6 +1,6 @@
 
 ![diagram](../raw/master/images/unity-logo-rgb.png)
-### Unity ML - Agents Wiki
+### Unity ML Agents Wiki
 [Home](../wiki)  
 ### Basic
 [Unity ML Agents Overview](Unity-Agents-Overview)  
