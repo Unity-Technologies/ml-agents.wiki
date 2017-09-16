@@ -18,13 +18,14 @@ There are three kinds of game objects you need to include in your scene in order
 ### Functionality
 
 #### The Academy
-The Academy is responsible for synchronizing the environment. For this reason there can only be one in the scene. The Academy is also used to determine how fast the simulation is going, its quality and what should be the display's resolution.
-The Academy modifies the environment at every step and every reset according to the logic defined in `AcademyStep()` and `AcademyReset()`.      
-The academy coordinates the Brains which is why all brain game objects should be child of the Academy.
+The Academy is responsible for:
+* Synchronizing the environment and keeping all agent's steps in pace. As such, there can only be one per scene. 
+* Determining the speed of the engine, its quality, and the display's resolution. 
+* Modifying the environment at every step and every reset according to the logic defined in `AcademyStep()` and `AcademyReset()`. 
+* Coordingating the Brains which must be set as children of the Academy.
 
-#### The Brain
-There can be multiple brains in the same scene and multiple agents can subscribe to the same brain. When multiple agents subscribe to a same brain, the decision process they follow will be the same. This does not mean their actions will necessarily be the same since the Brain makes decisions based on the individual state of the agent.
+#### Brains
+Each brain corresponds to a specific Decision-making method. This often aligns with a specific neural network model. A Brains is responsible for deciding the action of all the Agents which are linked to it. There can be multiple brains in the same scene and multiple agents can subscribe to the same brain. 
 
-#### The Agent
-There can be as many Agents of as many types as you like in the scene. Type here refers to "clones" of the agent, which mean their implementation of `Agents.cs` is the same. Keep in mind that the state size and action size of each agent must match the brain's parameters.  
-
+#### Agents
+Each agent within a scene takes actions according to the decisions provided by it's linked Brain. There can be as many Agents of as many types as you like in the scene. The state size and action size of each agent must match the brain's parameters in order for the Brain to decide actions for it.
