@@ -5,6 +5,7 @@
 ### Basic
 [Unity ML Agents Overview](Unity-Agents-Overview)  
 [Getting Started with Balance Ball](Getting-Started-with-Balance-Ball)  
+[Example Environments](Example-Environments)
 ### Advanced
 [Make a new Unity Environment](Making-a-new-Unity-Environment)  
 [Organize the Scene](Organizing-the-Scene)  
