@@ -1,6 +1,6 @@
 ## Unity SDK
 ### Headless Mode
-Currently headless mode is disabled due to memory leak issues. We hope to address these in a future version of Unity.
+Currently headless mode is disabled. We hope to address these in a future version of Unity.
 
 ### Rendering Speed and Synchronization
 Currently the speed of the game physics can only be increased to 100x real-time. The Academy also moves in time with FixedUpdate() rather than Update(), so game behavior tied to frame updates may be out of sync. 
