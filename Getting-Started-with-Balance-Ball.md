@@ -106,7 +106,7 @@ Once the training process displays an average reward of ~20 or greater, you can 
 
 ### Setting up TensorflowSharp Support _[Experimental]_
 1. Make sure you are using Unity 2017.1 or newer.
-2. Make sure the TensorflowSharp plugin is in your Asset folder. A Plugins folder which includes TF# can be downloaded [here](https://drive.google.com/file/d/0BxZSPcA0DrkfSEFWcFFCNVZ6U2s/view?usp=sharing).
+2. Make sure the TensorflowSharp plugin is in your Asset folder. A Plugins folder which includes TF# can be downloaded [here](https://s3.amazonaws.com/unity-agents/TFSharpPlugin.unitypackage).
 3. Go to `Edit` -> `Project Settings` -> `Player`
 4. For each of the platforms you target (**`PC, Mac and Linux Standalone`**, **`iOS`** or **`Android`**):   
 	1. Go into `Other Settings`.
