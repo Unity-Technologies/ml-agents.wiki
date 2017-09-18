@@ -21,7 +21,7 @@ This tutorial walks through the process of creating a Unity Environment. A Unity
 
 6. If you will be using Tensorflow Sharp in Unity, you must:
 	1. Make sure you are using Unity 2017.1 or newer.
-	2. Make sure the TensorflowSharp plugin is in your Asset folder. It can be downloaded [here].(https://s3.amazonaws.com/unity-agents/TFSharpPlugin.unitypackage)
+	2. Make sure the TensorflowSharp plugin is in your Asset folder. It can be downloaded [here](https://s3.amazonaws.com/unity-agents/TFSharpPlugin.unitypackage).
 	3. Go to `Edit` -> `Project Settings` -> `Player`
 	4. For each of the platforms you target (**`PC, Mac and Linux Standalone`**, **`iOS`** or **`Android`**):   
 		1. Go into `Other Settings`.
