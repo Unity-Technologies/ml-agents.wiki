@@ -116,7 +116,7 @@ Once the training process displays an average reward of ~20 or greater, you can 
 
 ### Embedding the trained model itself
 1. Run the final cell of the notebook under "Export the trained Tensorflow graph" to produce an `<env_name >.bytes` file. 
-2. Move `<env_name>.bytes` from `python/models/...` into `unity-environment/ML-Agents/Assets/Resources/TensorflowModels/`.
+2. Move `<env_name>.bytes` from `python/models/...` into `unity-environment/Assets/ML-Agents/Examples/3DBall/TFModels/`.
 3. Open the Unity Editor, and select the `3DBall` scene as described above. 
 4. Select the `3DBallBrain` object from the Scene hierarchy. 
 5. Change the `Type of Brain` to `Internal`.
