@@ -115,8 +115,8 @@ Once the training process displays an average reward of ~20 or greater, you can 
 5. Restart the Unity Editor.
 
 ### Embedding the trained model itself
-1. Run the final cell of the notebook under "Export the trained Tensorflow graph" to produce a `merged_graph.bytes` file. 
-2. Move `merged_graph.bytes` from `python/models/...` into `unity-environment/ML-Agents/Resources/TensorflowModels/`.
+1. Run the final cell of the notebook under "Export the trained Tensorflow graph" to produce an `<env_name >.bytes` file. 
+2. Move `<env_name>.bytes` from `python/models/...` into `unity-environment/ML-Agents/Resources/TensorflowModels/`.
 3. Open the Unity Editor, and select the `3DBall` scene as described above. 
 4. Select the `3DBallBrain` object from the Scene hierarchy. 
 5. Change the `Type of Brain` to `Internal`.
