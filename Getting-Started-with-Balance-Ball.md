@@ -116,11 +116,11 @@ Once the training process displays an average reward of ~20 or greater, you can 
 
 ### Embedding the trained model itself
 1. Run the final cell of the notebook under "Export the trained Tensorflow graph" to produce an `<env_name >.bytes` file. 
-2. Move `<env_name>.bytes` from `python/models/...` into `unity-environment/ML-Agents/Resources/TensorflowModels/`.
+2. Move `<env_name>.bytes` from `python/models/...` into `unity-environment/ML-Agents/Assets/Resources/TensorflowModels/`.
 3. Open the Unity Editor, and select the `3DBall` scene as described above. 
 4. Select the `3DBallBrain` object from the Scene hierarchy. 
 5. Change the `Type of Brain` to `Internal`.
-6. Drag the `merged_graph.bytes` file from the Project window of the Editor to the `Graph Model` placeholder in the `3DBallBrain` inspector window.
+6. Drag the `<env_name>.bytes` file from the Project window of the Editor to the `Graph Model` placeholder in the `3DBallBrain` inspector window.
 7. Set the `Graph Placeholder` size to 1. 
 8. Add a placeholder called `epsilon` with a type of `floating point` and a range of values from 0 to 0.
 9. Press the Play button at the top of the editor.
