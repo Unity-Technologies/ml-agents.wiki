@@ -30,7 +30,7 @@ Launch the Unity Editor, and log in, if necessary.
 2. Go to `Edit -> Project Settings -> Player`
     - Ensure that `Resolution and Presentation -> Run in Background` is Checked.
     - Ensure that `Resolution and Presentation -> Display Resolution Dialog` is set to Disabled.
-3. Locate `Ball3DBrain` within the Scene hierarchy in the editor. Ensure `Type of Brain` for this object is set to `External`.
+3. Expand the `Ball3DAcademy` GameObject and locate its child object `Ball3DBrain` within the Scene hierarchy in the editor. Ensure Type of Brain for this object is set to `External`.
 4. *File -> Build Settings*
 5. Choose your target platform:
     - (optional) Select “Developer Build” to log debug messages.
