@@ -100,11 +100,12 @@ From Tensorboard, you will see the summary statistics of six variables:
 * Value Estimates - The mean value estimate for all states visited by the agent. Should increase during a successful training session.
 * Policy Entropy - How random the decisions of the model are. Should slowly decrease during a successful training process. If it decreases too quickly, the `beta` hyperparameter should be increased.
 
-## Embedding Trained Brain into Unity Environment
+## Embedding Trained Brain into Unity Environment _[Experimental]_
+Once the training process displays an average reward of ~75 or greater, and there has been a recently saved model (denoted by the `Saved Model` message) you can choose to stop the training process. You now have a trained TensorFlow model. You must now convert the saved model to a Unity-ready format which can be embedded directly into the Unity project by following the steps below.
 
-Once the training process displays an average reward of ~75 or greater, you can stop the training process. You now have a trained TensorFlow model, but it is not yet in the format that Unity can understand.
+### Setting up TensorFlowSharp Support 
+Because TensorFlowSharp support is still experimental, it is disabled by default. In order to enable it, you must follow these steps. Please note that the `Internal` Brain mode will only be available once completing these steps.
 
-### Setting up TensorFlowSharp Support _[Experimental]_
 1. Make sure you are using Unity 2017.1 or newer.
 2. Make sure the TensorFlowSharp plugin is in your Asset folder. A Plugins folder which includes TF# can be downloaded [here](https://s3.amazonaws.com/unity-agents/TFSharpPlugin.unitypackage).
 3. Go to `Edit` -> `Project Settings` -> `Player`
@@ -114,7 +115,8 @@ Once the training process displays an average reward of ~75 or greater, you can 
 	3. In `Scripting Defined Symbols`, add the flag `ENABLE_TENSORFLOW`
 5. Restart the Unity Editor.
 
-### Embedding the trained model itself
+### Embedding the trained model into Unity
+
 1. Run the final cell of the notebook under "Export the trained TensorFlow graph" to produce an `<env_name >.bytes` file. 
 2. Move `<env_name>.bytes` from `python/models/...` into `unity-environment/Assets/ML-Agents/Examples/3DBall/TFModels/`.
 3. Open the Unity Editor, and select the `3DBall` scene as described above. 
