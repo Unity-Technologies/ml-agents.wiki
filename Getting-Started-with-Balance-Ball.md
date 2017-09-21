@@ -68,7 +68,7 @@ To launch jupyter, run in the command line:
 
 `jupyter notebook` 
 
-Then navigate to `localhost:8888` to access the notebooks.
+Then navigate to `localhost:8888` to access the notebooks. If you're new to jupyter, check out the [quick start guide](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/execute.html) before you continue.
 
 To ensure that your environment and the Python API work as expected, you can use the `python/Basics` Jupyter notebook. This notebook contains a simple walkthrough of the functionality of the API. Within `Basics`, be sure to set `env_name` to the name of the environment file you built earlier.
 
