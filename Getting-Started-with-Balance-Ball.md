@@ -47,7 +47,7 @@ In order to train an agent within the framework, you will need to install Python
 * Pillow
 * Python (2 or 3)
 * scipy
-* Tensorflow (1.0+)
+* TensorFlow (1.0+)
 
 ### Installing Dependencies
 To install dependencies, go into the `python` directory and run:
@@ -102,11 +102,11 @@ From Tensorboard, you will see the summary statistics of six variables:
 
 ## Embedding Trained Brain into Unity Environment
 
-Once the training process displays an average reward of ~20 or greater, you can stop the training process. You now have a trained Tensorflow model, but it is not yet in the format that Unity can understand.
+Once the training process displays an average reward of ~75 or greater, you can stop the training process. You now have a trained TensorFlow model, but it is not yet in the format that Unity can understand.
 
-### Setting up TensorflowSharp Support _[Experimental]_
+### Setting up TensorFlowSharp Support _[Experimental]_
 1. Make sure you are using Unity 2017.1 or newer.
-2. Make sure the TensorflowSharp plugin is in your Asset folder. A Plugins folder which includes TF# can be downloaded [here](https://s3.amazonaws.com/unity-agents/TFSharpPlugin.unitypackage).
+2. Make sure the TensorFlowSharp plugin is in your Asset folder. A Plugins folder which includes TF# can be downloaded [here](https://s3.amazonaws.com/unity-agents/TFSharpPlugin.unitypackage).
 3. Go to `Edit` -> `Project Settings` -> `Player`
 4. For each of the platforms you target (**`PC, Mac and Linux Standalone`**, **`iOS`** or **`Android`**):   
 	1. Go into `Other Settings`.
@@ -115,7 +115,7 @@ Once the training process displays an average reward of ~20 or greater, you can 
 5. Restart the Unity Editor.
 
 ### Embedding the trained model itself
-1. Run the final cell of the notebook under "Export the trained Tensorflow graph" to produce an `<env_name >.bytes` file. 
+1. Run the final cell of the notebook under "Export the trained TensorFlow graph" to produce an `<env_name >.bytes` file. 
 2. Move `<env_name>.bytes` from `python/models/...` into `unity-environment/Assets/ML-Agents/Examples/3DBall/TFModels/`.
 3. Open the Unity Editor, and select the `3DBall` scene as described above. 
 4. Select the `3DBallBrain` object from the Scene hierarchy. 
