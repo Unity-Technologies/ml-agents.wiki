@@ -79,9 +79,9 @@ In order to train an agent to correctly balance the ball, we will use a Reinforc
 
 In order to train the agents within the Ball Balance environment:
 
-1. Open `python/PPO` notebook from Jupyter.
+1. Open `python/PPO.ipynb` notebook from Jupyter.
 2. Set `env_name` to whatever you named your environment file.
-3. (opt) Set `run_path` directory to your choice. 
+3. (optional) Set `run_path` directory to your choice. 
 4. Run all cells of notebook except for final.
 
 ### Observing Training Progress
