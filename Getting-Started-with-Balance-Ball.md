@@ -40,6 +40,10 @@ Launch the Unity Editor, and log in, if necessary.
 ## Installing Python API
 In order to train an agent within the framework, you will need to install Python 2 or 3, and the dependencies described below.
 
+### Windows Users
+
+If you are a Windows user who is new to Python/TensorFlow, follow [this guide](https://nitishmutha.github.io/tensorflow/2017/01/22/TensorFlow-with-gpu-for-windows.html) to set up your Python environment.
+
 ### Requirements
 * Jupyter
 * Matplotlib
